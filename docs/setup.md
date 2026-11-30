@@ -119,7 +119,7 @@ If this happens during the initial “composer update mirrors” run it can prev
 Packages will then be downloaded from the old location, so you would not be using Private Packagist's more reliable downloads and CDN.
 It can also prevent notification URLs from updating, in which case your install statistics will be inaccurate.
 
-## Add VCS repositories (Git, Hg/Mercurial, SVN/Subversion)
+## Add VCS repositories (Git, SVN/Subversion)
 
 The sample composer.json file for *acme/website* contains two VCS repositories
 

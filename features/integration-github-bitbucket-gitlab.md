@@ -1,7 +1,7 @@
 # GitHub, Bitbucket, GitLab and Other Integrations
 ## Synchronization of Users, Teams, Permissions and Repositories
 
-Composer has broad support for version control systems, code hosting platforms and authentication protocols. As a consequence **Private Packagist is compatible with all the same systems and platforms**, namely Git, Mercurial or Subversion using SSH access, HTTP Basic Auth over SSL, or their native protocols.
+Composer has broad support for version control systems, code hosting platforms and authentication protocols. As a consequence **Private Packagist is compatible with all the same systems and platforms**, namely Git or Subversion using SSH access, HTTP Basic Auth over SSL, or their native protocols.
 
 To simplify the initial setup and maintenance of a Private Packagist account, we offer optional [synchronization](../docs/synchronizations-faq.md) for GitHub organizations, Bitbucket workspaces and GitLab groups.
 

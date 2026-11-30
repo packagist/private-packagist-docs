@@ -67,7 +67,7 @@ For all packages, except packages from mirrored third-party repositories that se
 | Change | Publication time |
 |---|---|
 | The version points to different code: a new commit, or a dist file with a different checksum | Updated to time Private Packagist imports the change |
-| The source or dist URL changes, and the version still points to the same git or Mercurial commit or to a dist file with the same checksum | Unchanged |
+| The source or dist URL changes, and the version still points to the same git commit or to a dist file with the same checksum | Unchanged |
 | The source or dist URL changes otherwise | Updated to time Private Packagist imports the change |
 | The release date or other metadata changes | Unchanged |
 
