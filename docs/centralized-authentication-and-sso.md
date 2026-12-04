@@ -32,6 +32,13 @@ Go to _Settings > Integrations_ and press the _Add Integration_ button.
 
 ![Create an integration](/Resources/public/img/docs/articles/centralized-authentication-and-sso/configure-integration.png)
 
+On Private Packagist Cloud, users must confirm their account on the next login after one of these changes:
+
+- You change the platform, the host or port of the URL or API URL, or the client ID of the integration.
+- The user's username or email address on the code hosting platform changed.
+
+To confirm, users enter their password, and their MFA code if MFA is enabled. Users who do not know their password can reset it on the same page.
+
 ### 2 - Connect your account via OAuth
 
 Go to your [profile](/profile) and find the _Connected accounts_ section. Click on the _Connect_ button to go through the OAuth authentication
