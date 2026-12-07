@@ -129,21 +129,21 @@ Older Composer clients carry known vulnerabilities and predate newer protections
 The _Composer client version restriction_ setting controls which Composer client versions may access your organization's Composer repository:
 
 - **All Composer versions allowed**: no restriction.
-- **Composer 2.2.\* (LTS) and 2.10.\* (latest)**: only the long-term-support and latest release lines are accepted.
-- **Composer 2.10.\* (latest only)**: only the latest release line is accepted.
+- **COMPOSER_VERSION_RESTRICTION_LTS_AND_LATEST_LABEL**: only the long-term-support and latest release lines are accepted.
+- **COMPOSER_VERSION_RESTRICTION_LATEST_ONLY_LABEL**: only the latest release line is accepted.
 
 The allowed release lines are tracked automatically. Private Packagist follows the current LTS and latest Composer release lines as published on Packagist.org, so the versions accepted by the latest and LTS options update as new Composer releases come out; you do not need to change the setting. When a line stops being the LTS or latest line, it stays accepted for a short grace period, so clients on the previous line are not blocked immediately.
 
-The restriction currently matches on the major and minor version only and ignores the patch version, so any patch release within an allowed line (for example `2.10.0` or `2.10.3`) is accepted. This is the first iteration of the setting, and we plan to make it more granular and configurable over time.
+The restriction currently matches on the major and minor version only and ignores the patch version, so every patch release within an allowed line is accepted. This is the first iteration of the setting, and we plan to make it more granular and configurable over time.
 
-New organizations default to _Composer 2.2.\* (LTS) and 2.10.\* (latest)_, which we recommend as a minimum. If your team can stay on the newest release, _Composer 2.10.\* (latest only)_ is better still. Existing organizations keep _All Composer versions allowed_ until you change it. We recommend switching to a more restricted policy once your developers, CI pipelines, and AI coding agents are on a supported version.
+New organizations default to _COMPOSER_VERSION_RESTRICTION_LTS_AND_LATEST_LABEL_, which we recommend as a minimum. If your team can stay on the newest release, _COMPOSER_VERSION_RESTRICTION_LATEST_ONLY_LABEL_ is better still. Existing organizations keep _All Composer versions allowed_ until you change it. We recommend switching to a more restricted policy once your developers, CI pipelines, and AI coding agents are on a supported version.
 
 The restriction applies only to Composer clients, identified from the request's user agent. All other tooling keeps working as before. When a restricted Composer client tries to fetch metadata or download an archive, the request is refused and Composer shows the reason:
 
 ```
 COMPOSER VERSION NOT ALLOWED
 
-Your organization restricts the allowed Composer client versions. Please upgrade to one of: 2.2.*, 2.10.*. See https://getcomposer.org/download/ for installation instructions.
+Your organization restricts the allowed Composer client versions. Please upgrade to one of: COMPOSER_VERSION_RESTRICTION_LTS_AND_LATEST_ALLOWED. See https://getcomposer.org/download/ for installation instructions.
 ```
 
 ### Why Composer plugins are a risk
