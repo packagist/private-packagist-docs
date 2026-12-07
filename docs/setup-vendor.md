@@ -77,6 +77,11 @@ production use. Composer recognizes the following [stabilities](https://getcompo
 `dev-main`, `dev-feature-1`, `1.0-a1`, `1.0-b1`, `1.0-rc1` and `1.0` then setting the minimum stability to `RC` will only
 allow the customer to install versions `1.0-rc1` and `1.0`.
 
+Access to a dev version, e.g. a branch like `dev-main`, gives the customer access to any commit of the package. A branch
+points to a new commit with every push, so Private Packagist delivers an archive of any commit the customer requests for
+it. This includes commits of versions the customer otherwise has no access to. To only give a customer access to tagged
+versions, set the minimum stability to `alpha` or higher.
+
 Instead of setting this for every individual package you can also set this once for the customer which then gets applied
 to all packages the customer has access to unless otherwise specified. 
 
