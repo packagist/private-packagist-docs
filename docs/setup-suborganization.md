@@ -83,8 +83,8 @@ $client->suborganizations()->mirroredRepositories()->add($suborganizationName, [
 
 ### Adding packages
 
-Existing packages can be shared into the suborganization via _Add Package > Organization Packages_.
-Select all necessary packages and add them to the suborganization, you can select to add their dependencies too. If you need to create new packages in a suborganization you can add them using the _Add Package_ dialog and the previously set up credentials.
+Suborganization admins can share existing packages into the suborganization via _Add Package > Organization Packages_.
+Select all necessary packages and add them to the suborganization, you can select to add their dependencies too. Dependencies that are not available to the suborganization are listed, but cannot be selected. Ask an admin of the main organization to make them available. If you need to create new packages in a suborganization you can add them using the _Add Package_ dialog and the previously set up credentials.
 
 Mirrored packages will automatically be added to your suborganization on use via composer commands. We do not recommend manually adding them to your suborganization.
 
