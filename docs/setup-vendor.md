@@ -146,6 +146,25 @@ $client->customers()->vendorBundles()->addOrEditVendorBundle(
 );
 ```
 
+### Combining vendor bundles and direct package access
+
+A customer can get access to the same package in several ways: through one or more vendor bundles and through direct
+access to the package. Private Packagist checks each of them separately. The customer can install a version if at least
+one of them allows it. Direct access to a package does not replace the limits of a vendor bundle; it grants access to further versions on top of them.
+
+For example, a customer gets access to `acme/library` in three ways:
+
+* Vendor bundle A: version constraint `^1.0`, minimum stability `stable`
+* Vendor bundle B: version constraint `^2.0`, minimum stability `alpha`
+* Direct access: version constraint `^3.0`, minimum stability `beta`
+
+The customer can install `1.1.0`, `2.0.2-a1`, `2.0.2-b1` and `3.0.3-b1`. A minimum stability also allows all more
+stable versions, so vendor bundle B gives access to the beta version `2.0.2-b1`. The customer cannot install `1.0.1-b1`
+or `3.0.3-a1`: vendor bundle A only allows stable versions, and direct access only allows beta or more stable versions.
+
+To limit a customer to fewer versions than a vendor bundle grants, change the limits of the bundle or remove the bundle
+from the customer. Direct access to the package cannot narrow them.
+
 ## Adding a package to an existing Composer project
 
 To install a package named "acme-company/api" into an existing project, the following steps are required:
