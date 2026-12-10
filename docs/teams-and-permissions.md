@@ -28,7 +28,7 @@ Independent of the access level, a team's settings page grants:
 - _Suborganization Permissions_: create suborganizations.
 - _Customer Permissions_: view or manage customers, for Private Packagist for Vendors.
 
-Owners and admins always have all of these.
+Owners and admins always have all of these. They also see the primary email address of every member. Members who want to keep an address from an organization make a different address their primary email, or use a separate account for that organization.
 
 Members of every team can always view their own teams, the _Owners_ and _Admins_ teams, and all organization members. The settings page lists this under _Organization Permissions_ and it cannot be turned off.
 
