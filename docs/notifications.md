@@ -37,7 +37,7 @@ Notification channels allow you to receive notifications via other means than em
 - **Microsoft Teams Webhook (Workflow)**: Sends notifications to your configured Microsoft Teams channel, using Power Automate Workflows.
 - **Webhook**: Sends an HTTP POST request to a defined URL optionally signed with a user supplied secret.
 
-Notification channels can be added on your organization’s settings page under _Notification channels > Add Notification Channel_.
+Notification channels can be added on your organization’s settings page under _Notification channels > Add notification channel_.
 
 ### Receiving Webhook Notifications
 
@@ -84,7 +84,7 @@ We recommend that you set up a webhook secret and validate the payload either us
 Every webhook notification channel has a deliveries section which shows you the most recent notifications the channel received. You can also resend previous notifications.
 
 ##### Test Notification
-Test notification to help you validate the setup of your webhook endpoint. You can send the notification by clicking on the "Trigger Test" button.
+Test notification to help you validate the setup of your webhook endpoint. To send it, open the actions menu of the channel on the _Notification channels_ page and select _Trigger test_.
 
 WEBHOOK_EXAMPLE[test]
 
